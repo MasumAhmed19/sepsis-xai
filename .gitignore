@@ -1,0 +1,218 @@
+# ============================================================================
+# SEPSIS XAI PROJECT - GITIGNORE FILE
+# ============================================================================
+# This file specifies which files and directories should NOT be tracked by Git
+
+# ============================================================================
+# PYTHON & ENVIRONMENT
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ============================================================================
+# JUPYTER NOTEBOOKS & IPYTHON
+# ============================================================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.jupyter/
+.ipython/
+*.ipynb_backup
+
+# ============================================================================
+# IDE & EDITOR
+# ============================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+.vim/
+.emacs.d/
+*.code-workspace
+
+# ============================================================================
+# DATA FILES (Raw & Large)
+# ============================================================================
+# Raw data - keep structure but ignore large CSVs
+Temporal_Sepsis_XAI/data/raw/*.csv
+Temporal_Sepsis_XAI/data/raw/*.xlsx
+Temporal_Sepsis_XAI/data/raw/*.xls
+Temporal_Sepsis_XAI/data/raw/*.tsv
+Temporal_Sepsis_XAI/data/raw/*.json
+
+# Preprocessed data - can be regenerated
+Temporal_Sepsis_XAI/data/preprocessed/*.csv
+Temporal_Sepsis_XAI/data/preprocessed/*.pkl
+Temporal_Sepsis_XAI/data/preprocessed/*.npz
+
+# Processed data
+Temporal_Sepsis_XAI/data/processed/*
+
+# ============================================================================
+# MODEL ARTIFACTS (Trained Models & Preprocessors)
+# ============================================================================
+Temporal_Sepsis_XAI/models/*.joblib
+Temporal_Sepsis_XAI/models/*.pkl
+Temporal_Sepsis_XAI/models/*.pickle
+Temporal_Sepsis_XAI/models/*.h5
+Temporal_Sepsis_XAI/models/*.pt
+Temporal_Sepsis_XAI/models/*.pth
+
+# ============================================================================
+# RESULTS & OUTPUTS (Auto-generated)
+# ============================================================================
+# These are regenerated on each run, no need to version
+Temporal_Sepsis_XAI/results/eda/*.png
+Temporal_Sepsis_XAI/results/eda/*.jpg
+Temporal_Sepsis_XAI/results/preprocessing/*.csv
+Temporal_Sepsis_XAI/results/preprocessing/*.json
+Temporal_Sepsis_XAI/results/feature_engineering/*.csv
+Temporal_Sepsis_XAI/results/feature_engineering/*.png
+Temporal_Sepsis_XAI/results/imbalance/*.csv
+Temporal_Sepsis_XAI/results/imbalance/*.png
+Temporal_Sepsis_XAI/results/shap/*.html
+Temporal_Sepsis_XAI/results/shap/*.csv
+Temporal_Sepsis_XAI/results/lime/*.html
+Temporal_Sepsis_XAI/results/lime/*.csv
+Temporal_Sepsis_XAI/results/comparison/*.csv
+Temporal_Sepsis_XAI/results/comparison/*.tex
+Temporal_Sepsis_XAI/results/ablation/*.csv
+Temporal_Sepsis_XAI/results/ablation/*.tex
+Temporal_Sepsis_XAI/results/figures/*.png
+Temporal_Sepsis_XAI/results/figures/*.pdf
+Temporal_Sepsis_XAI/results/figures/*.jpg
+Temporal_Sepsis_XAI/results/tables/*.csv
+Temporal_Sepsis_XAI/results/tables/*.tex
+
+# ============================================================================
+# CHECKPOINTS & STATUS
+# ============================================================================
+Temporal_Sepsis_XAI/checkpoints/status.json
+*.ckpt
+*.checkpoint
+
+# ============================================================================
+# MACHINE LEARNING SPECIFIC
+# ============================================================================
+catboost_info/
+lightning_logs/
+wandb/
+mlruns/
+.wandb/
+optuna_studies/
+
+# ============================================================================
+# TEMPORARY & LOG FILES
+# ============================================================================
+*.log
+*.txt
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ============================================================================
+# ENVIRONMENT & CONFIG
+# ============================================================================
+.env
+.env.local
+.env.*.local
+secrets/
+credentials/
+config_local.yaml
+
+# ============================================================================
+# OS FILES
+# ============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ============================================================================
+# LARGE FILES & ARCHIVES
+# ============================================================================
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ============================================================================
+# DOCUMENTATION BUILD
+# ============================================================================
+docs/_build/
+site/
+
+# ============================================================================
+# EXCEPTIONS - FILES TO KEEP
+# ============================================================================
+# The following files/patterns are important and should be tracked:
+
+# Keep the directory structure (but exclude data)
+!Temporal_Sepsis_XAI/data/raw/.gitkeep
+!Temporal_Sepsis_XAI/data/preprocessed/.gitkeep
+!Temporal_Sepsis_XAI/data/processed/.gitkeep
+!Temporal_Sepsis_XAI/models/.gitkeep
+!Temporal_Sepsis_XAI/results/eda/.gitkeep
+!Temporal_Sepsis_XAI/results/preprocessing/.gitkeep
+!Temporal_Sepsis_XAI/results/feature_engineering/.gitkeep
+!Temporal_Sepsis_XAI/results/imbalance/.gitkeep
+!Temporal_Sepsis_XAI/results/shap/.gitkeep
+!Temporal_Sepsis_XAI/results/lime/.gitkeep
+!Temporal_Sepsis_XAI/results/comparison/.gitkeep
+!Temporal_Sepsis_XAI/results/ablation/.gitkeep
+!Temporal_Sepsis_XAI/results/figures/.gitkeep
+!Temporal_Sepsis_XAI/results/tables/.gitkeep
+!Temporal_Sepsis_XAI/checkpoints/.gitkeep
+
+# Keep documentation and config files
+!README.md
+!*.md
+!requirements.txt
+!setup.py
+!setup.cfg
+!pyproject.toml
+!Makefile
+!.gitignore
+
+# ============================================================================
+# END OF GITIGNORE
+# ============================================================================
